@@ -468,9 +468,9 @@ h1, h2, h3, h4 {
 .toolkit-category-icon svg { width: 16px; height: 16px; }
 .toolkit-category ul { margin: 0; padding: 0; list-style: none; }
 .toolkit-category li { padding: 3px 0; color: #c4cedc; font-size: 13px; font-weight: 500; line-height: 1.4; }
-.toolkit-visuals { display: flex; min-width: 0; flex-direction: column; }
+.toolkit-visuals { display: flex; min-width: 0; max-width: 560px; flex-direction: column; }
 .toolkit-photo { min-width: 0; margin: 0; overflow: hidden; border: 1px solid rgba(133, 160, 205, .34); border-radius: 12px; background: #0d131d; box-shadow: 0 16px 34px rgba(0, 0, 0, .22); }
-.toolkit-photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 54% 48%; }
+.toolkit-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: center; }
 .toolkit-timeline-placeholder { position: relative; z-index: 1; display: flex; min-height: 105px; aspect-ratio: 16 / 5; flex-direction: column; justify-content: center; gap: 5px; margin: -16px 12px 0; padding: 16px; border: 1px dashed rgba(145, 167, 209, .36); border-radius: 10px; background: linear-gradient(135deg, #101725, #0b111b); }
 .toolkit-timeline-kicker { color: #91b6f4; font-size: 10px; font-weight: 800; letter-spacing: .13em; line-height: 1.4; text-transform: uppercase; }
 .toolkit-timeline-copy { color: #bbc6d5; font-size: 12px; line-height: 1.4; }
@@ -605,7 +605,6 @@ h1, h2, h3, h4 {
   .toolkit-grid { grid-template-columns: 1fr; gap: 12px; }
   .toolkit-category { min-height: 0; padding: 16px; }
   .toolkit-category li { font-size: 14px; }
-  .toolkit-photo img { aspect-ratio: 16 / 10; }
   .toolkit-timeline-placeholder { min-height: 90px; }
   .about-section { gap: var(--space-3); }
   .about-photo { min-height: 360px; }
@@ -1033,7 +1032,6 @@ body {
   .toolkit-grid { grid-template-columns: 1fr; gap: 12px; }
   .toolkit-category { min-height: 0; padding: 16px; }
   .toolkit-category li { font-size: 14px; }
-  .toolkit-photo img { aspect-ratio: 16 / 10; }
   .toolkit-timeline-placeholder { min-height: 90px; }
 
   .about-section { gap: 20px; }
