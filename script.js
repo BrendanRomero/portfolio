@@ -79,23 +79,28 @@ const navigation = document.querySelector("#primary-nav");
 const toolkitGrid = document.querySelector("#toolkit-grid");
 
 const toolkitCategories = [
-  { title: "Paid media", tools: ["Google Ads", "Meta Ads", "YouTube Ads", "TikTok Ads", "LinkedIn Ads"] },
-  { title: "Analytics", tools: ["Google Analytics 4", "YouTube Analytics", "Looker Studio", "Google Tag Manager", "Microsoft Excel", "Tableau"] },
-  { title: "Search and research", tools: ["Semrush", "Google Trends", "Google Search Console"] },
-  { title: "Social and publishing", tools: ["YouTube Studio", "Buffer", "Hootsuite", "Later"] },
-  { title: "Email and CRM", tools: ["HubSpot", "Mailchimp", "ActiveCampaign", "Klaviyo", "Salesforce", "Marketo"] },
-  { title: "Video and design", tools: ["Adobe Premiere Pro", "Adobe After Effects", "Adobe Photoshop", "Adobe Audition", "Adobe Illustrator", "Canva", "CapCut"] },
-  { title: "Project and operations", tools: ["Notion", "Asana", "Slack"] },
-  { title: "AI and workflow", tools: ["Claude", "Gemini"] }
+  { title: "Paid Media", icon: "↗", accent: "#79aaff", tools: ["Google Ads", "Meta Ads", "YouTube Ads", "TikTok Ads", "LinkedIn Ads"] },
+  { title: "Analytics", icon: "▥", accent: "#8f9bff", tools: ["Google Analytics 4", "YouTube Analytics", "Looker Studio", "Google Tag Manager", "Microsoft Excel", "Tableau"] },
+  { title: "Search & Research", icon: "⌕", accent: "#79b8e9", tools: ["Semrush", "Google Trends", "Google Search Console"] },
+  { title: "Social & Publishing", icon: "◎", accent: "#76c6c5", tools: ["YouTube Studio", "Buffer", "Hootsuite", "Later"] },
+  { title: "Email & CRM", icon: "✉", accent: "#ab91ed", tools: ["HubSpot", "Mailchimp", "ActiveCampaign", "Klaviyo", "Salesforce", "Marketo"] },
+  { title: "Video & Design", icon: "▣", accent: "#a68cf2", tools: ["Adobe Premiere Pro", "Adobe After Effects", "Adobe Photoshop", "Adobe Audition", "Adobe Illustrator", "Canva", "CapCut"] },
+  { title: "Project Operations", icon: "◫", accent: "#72b7d1", tools: ["Notion", "Asana", "Slack"] },
+  { title: "AI & Workflow", icon: "✦", accent: "#8bb6ee", tools: ["Claude", "Gemini"] }
 ];
 
-toolkitGrid.replaceChildren(...toolkitCategories.map(({ title, tools }) => {
+toolkitGrid.replaceChildren(...toolkitCategories.map(({ title, icon, accent, tools }) => {
   const category = document.createElement("article");
   category.className = "toolkit-category";
+  category.style.setProperty("--toolkit-accent", accent);
 
   const categoryTitle = document.createElement("h3");
   categoryTitle.className = "toolkit-category-title";
-  categoryTitle.textContent = title;
+  const categoryIcon = document.createElement("span");
+  categoryIcon.className = "toolkit-category-icon";
+  categoryIcon.textContent = icon;
+  categoryIcon.setAttribute("aria-hidden", "true");
+  categoryTitle.append(categoryIcon, document.createTextNode(title));
 
   const list = document.createElement("ul");
   tools.forEach((tool) => {
