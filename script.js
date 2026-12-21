@@ -6,7 +6,7 @@ const videos = [
     thumbnail: "./assets/videos/aem-cd7-dashboard.jpg",
     start: 0,
     type: "Product marketing",
-    objective: "Show the display’s features and help potential customers understand how it fits their vehicle.",
+    objective: "Product launch ad introducing AEM's best-selling CD-7 Carbon Dash.",
     audience: "Automotive enthusiasts and vehicle builders",
     responsibility: "Production and video presentation",
     purpose: "Product education and consideration"
@@ -18,19 +18,19 @@ const videos = [
     thumbnail: "https://i.ytimg.com/vi/5eZhYwDxYPc/hqdefault.jpg",
     start: 395,
     type: "Independent documentary",
-    objective: "Explore the production history and challenges behind Marvel's Blade.",
+    objective: "Exploring the years of delays, creative setbacks, and production troubles behind Marvel's Blade.",
     audience: "Film-history viewers and documentary audiences",
     responsibility: "Research, scripting, editing, and publication",
     purpose: "Audience growth and independent storytelling"
   },
   {
-    id: "CVveszK5V2E",
-    title: "Holley High Voltage 2021: 1972 Plymouth “Project Electrollite”",
+    id: "YnXjEi7-ots",
+    title: "Holley High Voltage: EV Build",
     channel: "Holley",
-    thumbnail: "https://i.ytimg.com/vi/CVveszK5V2E/hqdefault.jpg",
+    thumbnail: "https://i.ytimg.com/vi/YnXjEi7-ots/hqdefault.jpg",
     start: 0,
     type: "Product education",
-    objective: "Showcase the electrified 1972 Plymouth and Holley's high-voltage performance technology.",
+    objective: "Showcase high-voltage performance technology through vehicle electrification.",
     audience: "Automotive owners and EFI installers",
     responsibility: "Video production and instructional presentation",
     purpose: "Purchase support and product adoption"
@@ -42,7 +42,7 @@ const videos = [
     thumbnail: "./assets/videos/replacement-video.jpg",
     start: 1112,
     type: "Independent documentary",
-    objective: "Research and tell the story behind an unproduced film project.",
+    objective: "Exploring James Cameron's unrealized Spider-Man film, Marvel's early copyright battles, and the legal history behind the company we know today.",
     audience: "Film-history viewers and documentary audiences",
     responsibility: "Research, scripting, editing, and publication",
     purpose: "Audience growth and independent storytelling"
@@ -54,7 +54,7 @@ const videos = [
     thumbnail: "./assets/videos/ampere-sema-video.jpg",
     start: 578,
     type: "Event promotion",
-    objective: "Document an accelerated vehicle-electrification project during SEMA.",
+    objective: "Planned, filmed, and edited on-site at SEMA 2025, documenting Ampere EV's challenge to electrify a vehicle in just three days.",
     audience: "Automotive professionals and EV industry audiences",
     responsibility: "Video planning, filming, and production",
     purpose: "Event coverage and brand visibility"
@@ -66,7 +66,7 @@ const videos = [
     thumbnail: "./assets/videos/truck-show-mike-rowe.jpg",
     start: 1670,
     type: "Promotional interview",
-    objective: "Present an interview segment featuring Mike Rowe for a truck-industry podcast audience.",
+    objective: "An in-depth conversation with television personality Mike Rowe on The Truck Show Podcast.",
     audience: "Truck enthusiasts and workforce-focused viewers",
     responsibility: "Interview production and final video presentation",
     purpose: "Editorial engagement and audience interest"
