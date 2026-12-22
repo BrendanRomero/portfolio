@@ -30,7 +30,7 @@ const videos = [
     thumbnail: "https://i.ytimg.com/vi/YnXjEi7-ots/hqdefault.jpg",
     start: 0,
     type: "Product education",
-    objective: "Showcase high-voltage performance technology through vehicle electrification.",
+    objective: "A promotional video showcasing Holley’s latest tech in action at the 2023 SEMA Show in Las Vegas.",
     audience: "Automotive owners and EFI installers",
     responsibility: "Video production and instructional presentation",
     purpose: "Purchase support and product adoption"
